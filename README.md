@@ -31,4 +31,22 @@ No private repository source is required to work on this sandbox.
 - Prefer reversible, thin integrations over core forks or duplicate lifecycle authorities.
 - Treat your output as research/proposal, not accepted SATRAP architecture.
 
-Read `MISSION.md` and execute it autonomously.
+## Packet (this checkout)
+
+| Path | Role |
+|---|---|
+| `RECOMMENDATION.md` | Smallest defensible recommendation |
+| `research/UPSTREAM_SURFACE_MAP.md` | Pinned Hermes plugin/hook/child map |
+| `research/FAILURE_AND_THREAT_MODEL.md` | Failure catalog + guarantee vs advisory |
+| `research/ARCHITECTURE_OPTIONS.md` | A/B/C/D comparison |
+| `research/EVALUATION_PLAN.md` | What was tested and what was not |
+| `research/RESULTS.md` | Measurements and negative results |
+| `research/ADOPTION_MATRIX.md` | ADOPT / guardrails / experimental / REJECT |
+| `research/REPRODUCIBILITY.md` | How to re-run |
+| `prototype/` | Executable Option A/B fixtures + evals |
+
+```bash
+PYTHONPATH=. python3 prototype/run_evals.py
+```
+
+Read `MISSION.md` for the original charge. This tree is research output, not an accepted architecture.

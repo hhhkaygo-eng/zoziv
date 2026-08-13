@@ -1,0 +1,88 @@
+{
+  "epistemic": "MEASUREMENT of synthetic fixtures only; not SATRAP; not live Hermes.",
+  "upstream_ref": "NousResearch/hermes-agent@01a1037d1e6d7b6eb96a786ef282c3aea4818194",
+  "unit": {
+    "tests_run": 36,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "ok": true,
+    "failure_names": [],
+    "error_names": []
+  },
+  "competing": {
+    "A": {
+      "option": "A",
+      "scenarios": {
+        "concurrent_children": {
+          "n": 4,
+          "pass": true
+        },
+        "unrelated_task_switch": {
+          "aware": true,
+          "pass": true
+        },
+        "failed_deliverable": {
+          "acceptance": "UNSATISFIED",
+          "pass": true
+        },
+        "verified_removed": {
+          "removed": true,
+          "pass": true
+        },
+        "close_unresolved_no_edits": {
+          "nudge": null,
+          "pass": true
+        },
+        "close_unresolved_with_edits": {
+          "nudge": true,
+          "pass": true,
+          "enforced": false
+        },
+        "spawn_outside_turn": {
+          "ok": null,
+          "pass": true,
+          "note": "A does not offer spawn; no extra failure surface"
+        }
+      },
+      "all_pass": true,
+      "child_count": 7
+    },
+    "B": {
+      "option": "B",
+      "scenarios": {
+        "concurrent_children": {
+          "n": 4,
+          "pass": true
+        },
+        "unrelated_task_switch": {
+          "aware": true,
+          "pass": true
+        },
+        "failed_deliverable": {
+          "acceptance": "UNSATISFIED",
+          "pass": true
+        },
+        "verified_removed": {
+          "removed": true,
+          "pass": true
+        },
+        "close_unresolved_no_edits": {
+          "nudge": null,
+          "pass": true
+        },
+        "close_unresolved_with_edits": {
+          "nudge": true,
+          "pass": true,
+          "enforced": false
+        },
+        "spawn_outside_turn": {
+          "ok": false,
+          "pass": true
+        }
+      },
+      "all_pass": true,
+      "child_count": 7
+    }
+  }
+}
